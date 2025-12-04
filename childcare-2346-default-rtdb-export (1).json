@@ -1,0 +1,142 @@
+{
+  "Usuarios_ChildCare": {
+    "55X6BOpuVSgLcEZGZgZynbKnNMn1": {
+      "correo_Electronico": "bbjw2304@gmail.com",
+      "nombre": "Beatriz",
+      "plantas": {
+        "-OeYSyRsNVNgso8_b-fw": {
+          "altura_cm": 30,
+          "creadoEn": 1763679137421,
+          "grosor_cm": 3,
+          "hojas": 6,
+          "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F55X6BOpuVSgLcEZGZgZynbKnNMn1%2F-OeYSyRsNVNgso8_b-fw.jpg?alt=media&token=0a7bdf21-81d3-4443-affc-4d7543de99f8",
+          "nombre": "Girasol",
+          "total": 10
+        }
+      },
+      "rol": 2,
+      "zona": "Pantepec"
+    },
+    "5WZ1vVthWHR47MO7Bj9T1pOVip43": {
+      "correo_Electronico": "wilolopezwilolopez03@gmail.com",
+      "nombre": "Wilbers",
+      "rol": 1,
+      "zona": "Pantepec"
+    },
+    "5k5sWGjUb9PSSViyl5HhQEFOqX23": {
+      "correo_Electronico": "yorwinlopest03@gmail.com",
+      "nombre": "Jordan",
+      "plantas": {
+        "-OeYJ2FXRu7VnVlj8spw": {
+          "altura_cm": 196,
+          "creadoEn": 1763676535683,
+          "grosor_cm": 96,
+          "hojas": 16,
+          "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F-OeYJ2FXRu7VnVlj8spw.jpg?alt=media&token=96434adc-ac9d-4162-a2dd-951f1fc050df",
+          "nombre": "Platano",
+          "total": 10
+        },
+        "-OeYJ8m8CapxH-grmpPv": {
+          "altura_cm": 9496,
+          "creadoEn": 1763676561993,
+          "grosor_cm": 646,
+          "hojas": 596,
+          "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F5k5sWGjUb9PSSViyl5HhQEFOqX23%2F-OeYJ8m8CapxH-grmpPv.jpg?alt=media&token=2b1c85dc-7fac-4f39-be4b-c908b859b0b6",
+          "nombre": "Cierula",
+          "total": 6465
+        },
+        "-OeYOg1eZ3NP7JsKjtET": {
+          "altura_cm": 58,
+          "creadoEn": 1763678013277,
+          "grosor_cm": 66,
+          "hojas": 515,
+          "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F5k5sWGjUb9PSSViyl5HhQEFOqX23%2F-OeYOg1eZ3NP7JsKjtET.jpg?alt=media&token=4dfd8387-3079-44c9-8ac8-b4a865eea29b",
+          "nombre": "Tomates",
+          "total": 251
+        },
+        "-OeYSAwRHf3MFqLLYsNl": {
+          "altura_cm": 10,
+          "creadoEn": 1763678930078,
+          "grosor_cm": 2,
+          "hojas": 5,
+          "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F-OeYSAwRHf3MFqLLYsNl.jpg?alt=media&token=92681e3b-9c46-45f2-bdfe-7a0cad0ff573",
+          "nombre": "Cebolla",
+          "total": 2
+        }
+      },
+      "rol": 2,
+      "zona": "Rayón"
+    },
+    "ReaCz2gCRncn4aus6BPYw3onOQp2": {
+      "correo_Electronico": "bsd5z56bl@gmail.com",
+      "nombre": "Blanca ",
+      "rol": 1,
+      "zona": "Rayón"
+    },
+    "iGT93zeTmlYmh5gABwV2zZpGOiE3": {
+      "correo_Electronico": "bbsd82310z@gmail.com",
+      "nombre": "Blanca Beatriz",
+      "rol": 0
+    },
+    "jBgo8K4ZCeTK43TscNQHeyfjCA02": {
+      "correo_Electronico": "beatriz1023z@gmail.com",
+      "nombre": "Blanca",
+      "rol": 1,
+      "zona": "Tapilula"
+    },
+    "xArjzsj2OTR5jv0iZMMQGJF7Uhi1": {
+      "correo_Electronico": "estradawilber422@gmail.com",
+      "nombre": "Solovino",
+      "plantas": {
+        "-OeYwGr8LLguH3Up4bFw": {
+          "altura_cm": 10,
+          "creadoEn": 1763687079165,
+          "grosor_cm": 5,
+          "hojas": 58,
+          "nombre": "Cacate",
+          "total": 458
+        }
+      },
+      "rol": 2,
+      "zona": "Rayón"
+    }
+  },
+  "plantas": {
+    "-OdsqwqXpWmITxJpY48r": {
+      "altura_cm": 2,
+      "creadoEn": 1762964263938,
+      "grosor_cm": 10,
+      "hojas": 10,
+      "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F-OdsqwqXpWmITxJpY48r.jpg?alt=media&token=d370f7fb-bb76-43e8-a47c-8348afefa459",
+      "nombre": "Fresa5",
+      "total": 3
+    },
+    "-OdzZHkQiMo6JhHP7yWx": {
+      "altura_cm": 5,
+      "creadoEn": 1763076815097,
+      "grosor_cm": 2,
+      "hojas": 2,
+      "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F-OdzZHkQiMo6JhHP7yWx.jpg?alt=media&token=77c45729-f029-4605-a5df-6549f5a59184",
+      "nombre": "Coco",
+      "total": 13
+    },
+    "-Odz_PmsSG7X3oF1I3Qi": {
+      "altura_cm": 20,
+      "creadoEn": 1763077110057,
+      "grosor_cm": 23,
+      "hojas": 23,
+      "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F-Odz_PmsSG7X3oF1I3Qi.jpg?alt=media&token=c56a641f-43c7-405d-98a0-5ebc459d096f",
+      "nombre": "Fresa3",
+      "total": 20
+    },
+    "-OeSYyZDNgIZVjr49TOS": {
+      "altura_cm": 50,
+      "creadoEn": 1763580049852,
+      "grosor_cm": 5,
+      "hojas": 50,
+      "imagenUrl": "https://firebasestorage.googleapis.com/v0/b/childcare-2346.appspot.com/o/plantas%2F-OeSYyZDNgIZVjr49TOS.jpg?alt=media&token=e216099b-0402-4f98-b48f-a5da044e7fa9",
+      "nombre": "Tuwi",
+      "total": 5
+    }
+  }
+}
